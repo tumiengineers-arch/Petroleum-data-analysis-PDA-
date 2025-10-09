@@ -1,0 +1,1001 @@
+sales_id,date,region,product_type,volume_sold_liters,unit_price,customer_type,sales_channel
+1,2023-11-24,Gauteng,Petrol,2185.43,1.77,Commercial,Online
+2,2023-04-25,KwaZulu-Natal,Kerosene,3793.97,1.56,Retail,Online
+3,2023-10-30,Eastern Cape,Petrol,1202.08,1.29,Retail,Online
+4,2023-04-22,KwaZulu-Natal,Kerosene,761.38,1.72,Retail,Online
+5,2023-11-29,Eastern Cape,Petrol,3205.02,1.62,Commercial,In-Person
+6,2023-01-04,KwaZulu-Natal,Kerosene,592.63,1.78,Commercial,In-Person
+7,2023-05-23,KwaZulu-Natal,Petrol,4245.99,1.33,Commercial,Online
+8,2023-02-17,Eastern Cape,Petrol,1318.21,1.31,Commercial,In-Person
+9,2023-11-06,Western Cape,Petrol,1869.09,1.51,Commercial,Online
+10,2023-07-13,Gauteng,Kerosene,2443.75,1.37,Commercial,In-Person
+11,2023-10-23,KwaZulu-Natal,Kerosene,3253.34,1.28,Retail,Online
+12,2023-12-05,KwaZulu-Natal,Diesel,1814.65,1.42,Retail,Online
+13,2023-02-21,Eastern Cape,Diesel,2552.31,1.67,Commercial,In-Person
+14,2023-03-25,Western Cape,Diesel,1398.53,1.51,Retail,In-Person
+15,2023-12-26,Gauteng,Kerosene,3165.87,1.23,Retail,Online
+16,2023-03-25,Eastern Cape,Diesel,3233.95,1.3,Commercial,Online
+17,2023-12-17,Western Cape,Petrol,792.73,1.77,Retail,Online
+18,2023-06-11,Eastern Cape,Diesel,4845.34,1.69,Retail,Online
+19,2023-10-18,Western Cape,Petrol,1870.76,1.26,Commercial,In-Person
+20,2023-11-26,Eastern Cape,Petrol,3579.05,1.46,Commercial,Online
+21,2023-05-07,Western Cape,Kerosene,1049.17,1.5,Commercial,In-Person
+22,2023-07-05,KwaZulu-Natal,Petrol,654.75,1.75,Commercial,Online
+23,2023-01-25,Gauteng,Petrol,1664.51,1.6,Retail,In-Person
+24,2023-11-02,Gauteng,Diesel,1902.7,1.51,Commercial,In-Person
+25,2023-09-28,Western Cape,Kerosene,2960.2,1.31,Retail,Online
+26,2023-12-16,Western Cape,Kerosene,4863.13,1.67,Commercial,Online
+27,2023-05-31,Eastern Cape,Petrol,4727.75,1.74,Commercial,Online
+28,2023-05-15,KwaZulu-Natal,Kerosene,3190.55,1.75,Retail,In-Person
+29,2023-11-24,KwaZulu-Natal,Petrol,898.22,1.32,Commercial,Online
+30,2023-10-04,Gauteng,Kerosene,703.52,1.4,Commercial,In-Person
+31,2023-01-10,Gauteng,Diesel,2249.05,1.36,Commercial,Online
+32,2023-01-30,KwaZulu-Natal,Kerosene,4229.32,1.41,Retail,Online
+33,2023-09-06,Gauteng,Kerosene,1764.21,1.53,Retail,Online
+34,2023-12-04,Eastern Cape,Kerosene,1134.16,1.68,Retail,In-Person
+35,2023-09-28,Eastern Cape,Petrol,835.48,1.79,Retail,In-Person
+36,2023-07-24,Western Cape,Diesel,3975.1,1.32,Commercial,Online
+37,2023-05-07,KwaZulu-Natal,Petrol,524.85,1.69,Commercial,Online
+38,2023-10-29,KwaZulu-Natal,Kerosene,3680.86,1.64,Retail,Online
+39,2023-02-06,Gauteng,Petrol,3970.72,1.24,Retail,Online
+40,2023-06-19,Gauteng,Kerosene,2113.1,1.27,Retail,In-Person
+41,2023-12-09,Eastern Cape,Petrol,4383.97,1.57,Retail,In-Person
+42,2023-05-05,Eastern Cape,Diesel,1989.04,1.24,Retail,Online
+43,2023-02-19,Eastern Cape,Diesel,1899.42,1.4,Commercial,In-Person
+44,2023-08-28,Gauteng,Kerosene,3783.23,1.58,Retail,Online
+45,2023-07-26,Western Cape,Petrol,4492.46,1.48,Retail,Online
+46,2023-04-08,Eastern Cape,Petrol,1038.17,1.63,Commercial,Online
+47,2023-05-23,Eastern Cape,Petrol,3923.53,1.54,Retail,In-Person
+48,2023-10-09,Gauteng,Petrol,3969.35,1.5,Retail,Online
+49,2023-05-02,KwaZulu-Natal,Diesel,2852.3,1.46,Commercial,In-Person
+50,2023-04-20,Eastern Cape,Petrol,614.39,1.26,Retail,In-Person
+51,2023-01-02,Eastern Cape,Diesel,641.43,1.58,Commercial,In-Person
+52,2023-08-05,Eastern Cape,Petrol,1914.6,1.51,Retail,In-Person
+53,2023-04-22,Gauteng,Kerosene,4584.05,1.35,Retail,In-Person
+54,2023-01-30,Gauteng,Kerosene,2346.72,1.65,Commercial,Online
+55,2023-01-30,Gauteng,Petrol,1529.59,1.25,Retail,Online
+56,2023-12-12,KwaZulu-Natal,Diesel,1803.88,1.3,Retail,Online
+57,2023-10-24,Gauteng,Kerosene,4683.64,1.68,Retail,In-Person
+58,2023-12-03,Western Cape,Diesel,3350.32,1.72,Retail,In-Person
+59,2023-05-03,Western Cape,Diesel,4116.52,1.31,Retail,In-Person
+60,2023-08-23,Western Cape,Petrol,4516.52,1.52,Retail,In-Person
+61,2023-11-15,Gauteng,Petrol,4133.48,1.74,Retail,In-Person
+62,2023-03-09,Western Cape,Petrol,1931.02,1.27,Retail,In-Person
+63,2023-05-26,KwaZulu-Natal,Diesel,1525.71,1.46,Commercial,Online
+64,2023-12-08,Western Cape,Kerosene,4181.07,1.72,Retail,Online
+65,2023-05-16,Gauteng,Petrol,531.28,1.51,Retail,In-Person
+66,2023-05-25,KwaZulu-Natal,Kerosene,2378.35,1.33,Commercial,Online
+67,2023-12-18,Western Cape,Kerosene,1039.39,1.4,Commercial,In-Person
+68,2023-01-27,Gauteng,Kerosene,4743.09,1.39,Commercial,In-Person
+69,2023-01-23,Gauteng,Diesel,2834.56,1.62,Retail,In-Person
+70,2023-03-24,Eastern Cape,Kerosene,2136.33,1.78,Commercial,Online
+71,2023-02-27,Gauteng,Kerosene,4831.01,1.35,Retail,Online
+72,2023-07-09,KwaZulu-Natal,Diesel,2737.62,1.38,Retail,Online
+73,2023-06-07,Western Cape,Petrol,1781.78,1.22,Commercial,Online
+74,2023-12-16,KwaZulu-Natal,Kerosene,3243.04,1.5,Retail,In-Person
+75,2023-10-14,Eastern Cape,Kerosene,731.65,1.37,Retail,Online
+76,2023-03-25,KwaZulu-Natal,Diesel,4587.2,1.34,Retail,Online
+77,2023-06-20,Eastern Cape,Kerosene,1152.03,1.49,Retail,In-Person
+78,2023-03-23,Gauteng,Diesel,4935.43,1.35,Retail,In-Person
+79,2023-04-24,KwaZulu-Natal,Diesel,3524.61,1.66,Commercial,In-Person
+80,2023-04-27,KwaZulu-Natal,Petrol,1569.37,1.64,Retail,In-Person
+81,2023-06-18,Western Cape,Petrol,2155.02,1.58,Commercial,In-Person
+82,2023-11-25,Eastern Cape,Kerosene,3350.88,1.52,Commercial,Online
+83,2023-03-01,Western Cape,Petrol,906.3,1.7,Commercial,Online
+84,2023-02-25,Eastern Cape,Diesel,1943.51,1.31,Commercial,In-Person
+85,2023-11-07,Gauteng,Diesel,683.49,1.55,Retail,In-Person
+86,2023-01-23,Eastern Cape,Petrol,3549.04,1.21,Retail,In-Person
+87,2023-08-09,Gauteng,Kerosene,2804.42,1.34,Commercial,In-Person
+88,2023-12-06,Gauteng,Kerosene,3403.28,1.3,Commercial,In-Person
+89,2023-12-08,Eastern Cape,Diesel,3609.22,1.43,Commercial,In-Person
+90,2023-10-11,KwaZulu-Natal,Petrol,4715.28,1.28,Commercial,In-Person
+91,2023-12-13,KwaZulu-Natal,Kerosene,2034.8,1.27,Commercial,In-Person
+92,2023-10-08,Gauteng,Diesel,4661.12,1.73,Commercial,Online
+93,2023-08-09,Western Cape,Diesel,1660.74,1.6,Commercial,In-Person
+94,2023-12-12,KwaZulu-Natal,Kerosene,4177.5,1.53,Commercial,Online
+95,2023-12-04,Gauteng,Diesel,2883.43,1.35,Commercial,Online
+96,2023-05-01,Western Cape,Petrol,918.96,1.74,Retail,Online
+97,2023-01-13,Gauteng,Petrol,4551.88,1.58,Commercial,Online
+98,2023-08-22,Eastern Cape,Kerosene,2025.63,1.41,Retail,In-Person
+99,2023-09-11,Eastern Cape,Petrol,3766.8,1.74,Retail,Online
+100,2023-02-24,Eastern Cape,Petrol,4491.89,1.67,Retail,In-Person
+101,2023-01-26,KwaZulu-Natal,Petrol,3389.14,1.25,Commercial,Online
+102,2023-08-26,Western Cape,Diesel,1227.33,1.74,Commercial,In-Person
+103,2023-03-23,Eastern Cape,Diesel,3228.93,1.21,Commercial,Online
+104,2023-11-23,Western Cape,Kerosene,956.62,1.6,Commercial,Online
+105,2023-05-21,Eastern Cape,Petrol,522.78,1.3,Commercial,Online
+106,2023-05-20,Western Cape,Diesel,2969.3,1.62,Retail,Online
+107,2023-03-19,KwaZulu-Natal,Diesel,3433.83,1.33,Retail,Online
+108,2023-02-02,Eastern Cape,Diesel,3704.81,1.34,Commercial,In-Person
+109,2023-08-01,Gauteng,Petrol,1964.3,1.65,Commercial,In-Person
+110,2023-10-27,Gauteng,Kerosene,3423.35,1.71,Commercial,In-Person
+111,2023-01-04,Western Cape,Diesel,3459.26,1.54,Commercial,In-Person
+112,2023-10-03,KwaZulu-Natal,Diesel,921.54,1.42,Retail,In-Person
+113,2023-08-12,Eastern Cape,Petrol,1693.41,1.35,Commercial,In-Person
+114,2023-12-09,Eastern Cape,Kerosene,4878.55,1.44,Retail,In-Person
+115,2023-03-07,Gauteng,Diesel,4514.21,1.58,Retail,Online
+116,2023-11-26,Eastern Cape,Petrol,4076.65,1.5,Commercial,Online
+117,2023-01-26,Western Cape,Diesel,3096.07,1.5,Commercial,Online
+118,2023-08-21,Western Cape,Diesel,1378.59,1.63,Commercial,In-Person
+119,2023-08-04,Western Cape,Petrol,1763.48,1.21,Commercial,Online
+120,2023-10-04,Gauteng,Diesel,3404.63,1.31,Retail,Online
+121,2023-11-30,Gauteng,Petrol,4732.06,1.77,Retail,Online
+122,2023-01-11,KwaZulu-Natal,Petrol,4616.89,1.42,Retail,In-Person
+123,2023-12-09,Gauteng,Kerosene,569.55,1.76,Retail,In-Person
+124,2023-12-25,Western Cape,Diesel,2426.83,1.78,Retail,Online
+125,2023-03-25,Western Cape,Petrol,4836.29,1.71,Retail,In-Person
+126,2023-10-22,Eastern Cape,Diesel,1825.02,1.43,Retail,Online
+127,2023-10-31,KwaZulu-Natal,Petrol,4330.12,1.39,Commercial,Online
+128,2023-10-17,Gauteng,Diesel,1262.72,1.53,Commercial,In-Person
+129,2023-02-05,Western Cape,Petrol,4712.7,1.62,Commercial,In-Person
+130,2023-02-24,Eastern Cape,Diesel,3065.28,1.26,Commercial,Online
+131,2023-08-11,KwaZulu-Natal,Kerosene,3267.53,1.79,Commercial,In-Person
+132,2023-08-27,Eastern Cape,Kerosene,1130.38,1.51,Commercial,In-Person
+133,2023-05-06,Gauteng,Diesel,4448.18,1.64,Commercial,Online
+134,2023-08-26,Eastern Cape,Diesel,3636.57,1.62,Retail,In-Person
+135,2023-06-16,KwaZulu-Natal,Diesel,2117.71,1.38,Retail,In-Person
+136,2023-05-13,Western Cape,Diesel,4142.13,1.69,Commercial,Online
+137,2023-09-22,KwaZulu-Natal,Petrol,4401.83,1.75,Retail,In-Person
+138,2023-09-08,KwaZulu-Natal,Kerosene,2801.04,1.5,Commercial,In-Person
+139,2023-08-18,Gauteng,Petrol,4092.33,1.59,Commercial,Online
+140,2023-07-27,KwaZulu-Natal,Diesel,3658.85,1.68,Commercial,In-Person
+141,2023-10-11,Western Cape,Diesel,4505.02,1.4,Commercial,In-Person
+142,2023-12-26,Eastern Cape,Diesel,2190.12,1.26,Commercial,In-Person
+143,2023-04-29,Gauteng,Kerosene,3102.26,1.22,Retail,In-Person
+144,2023-03-03,KwaZulu-Natal,Petrol,2595.19,1.53,Retail,In-Person
+145,2023-05-22,Western Cape,Petrol,1789.44,1.55,Retail,In-Person
+146,2023-04-27,Western Cape,Petrol,637.25,1.22,Commercial,Online
+147,2023-12-29,KwaZulu-Natal,Diesel,4201.7,1.42,Retail,Online
+148,2023-10-11,Western Cape,Kerosene,1071.77,1.51,Retail,In-Person
+149,2023-02-22,Gauteng,Kerosene,3964.97,1.33,Commercial,In-Person
+150,2023-09-03,Eastern Cape,Diesel,3303.01,1.25,Retail,Online
+151,2023-05-10,Eastern Cape,Petrol,732.57,1.52,Retail,In-Person
+152,2023-09-09,Gauteng,Kerosene,2932.86,1.58,Retail,Online
+153,2023-03-18,Western Cape,Petrol,3767.41,1.79,Retail,Online
+154,2023-10-13,Eastern Cape,Kerosene,2823.35,1.39,Retail,In-Person
+155,2023-08-19,Eastern Cape,Diesel,4078.34,1.36,Commercial,In-Person
+156,2023-10-19,Gauteng,Kerosene,2475.37,1.25,Retail,Online
+157,2023-11-17,KwaZulu-Natal,Diesel,614.08,1.78,Retail,Online
+158,2023-05-03,KwaZulu-Natal,Kerosene,4261.91,1.62,Retail,Online
+159,2023-01-02,Eastern Cape,Diesel,2340.29,1.3,Commercial,In-Person
+160,2023-01-17,KwaZulu-Natal,Diesel,1203.97,1.35,Commercial,In-Person
+161,2023-02-06,KwaZulu-Natal,Diesel,2971.52,1.63,Retail,In-Person
+162,2023-02-28,KwaZulu-Natal,Kerosene,3470.89,1.37,Retail,In-Person
+163,2023-03-14,Gauteng,Petrol,4796.89,1.64,Retail,In-Person
+164,2023-11-01,Western Cape,Diesel,2994.59,1.57,Retail,In-Person
+165,2023-12-19,Western Cape,Kerosene,2388.2,1.35,Commercial,In-Person
+166,2023-09-14,Eastern Cape,Diesel,2101.88,1.65,Retail,Online
+167,2023-08-10,Western Cape,Kerosene,564.77,1.27,Commercial,Online
+168,2023-02-16,KwaZulu-Natal,Kerosene,707.01,1.22,Retail,In-Person
+169,2023-10-23,Gauteng,Petrol,4349.57,1.62,Commercial,In-Person
+170,2023-05-23,KwaZulu-Natal,Kerosene,2633.78,1.26,Commercial,In-Person
+171,2023-02-16,Eastern Cape,Diesel,2712.27,1.48,Commercial,In-Person
+172,2023-06-14,Gauteng,Petrol,1279.41,1.46,Commercial,In-Person
+173,2023-12-22,Eastern Cape,Diesel,2293.27,1.57,Commercial,Online
+174,2023-08-21,Gauteng,Diesel,3357.92,1.23,Commercial,In-Person
+175,2023-03-01,Eastern Cape,Kerosene,2185.76,1.58,Retail,In-Person
+176,2023-07-31,Gauteng,Petrol,2764.11,1.71,Commercial,In-Person
+177,2023-11-17,Eastern Cape,Petrol,3464.12,1.3,Retail,In-Person
+178,2023-10-09,KwaZulu-Natal,Diesel,817.56,1.59,Commercial,In-Person
+179,2023-03-04,Gauteng,Kerosene,619.3,1.55,Retail,Online
+180,2023-06-09,Gauteng,Kerosene,4731.04,1.55,Commercial,Online
+181,2023-04-26,Gauteng,Diesel,2246.76,1.59,Retail,Online
+182,2023-09-13,Western Cape,Kerosene,2562.14,1.53,Commercial,In-Person
+183,2023-09-05,Eastern Cape,Petrol,4736.59,1.43,Commercial,Online
+184,2023-07-16,KwaZulu-Natal,Kerosene,4825.36,1.74,Retail,Online
+185,2023-05-22,Eastern Cape,Diesel,1381.06,1.24,Commercial,Online
+186,2023-05-25,Western Cape,Kerosene,953.5,1.21,Commercial,Online
+187,2023-08-17,Eastern Cape,Diesel,924.99,1.61,Commercial,In-Person
+188,2023-08-22,Western Cape,Petrol,820.35,1.39,Retail,In-Person
+189,2023-04-30,Eastern Cape,Petrol,4301.94,1.21,Commercial,In-Person
+190,2023-12-28,Eastern Cape,Diesel,4165.11,1.37,Retail,In-Person
+191,2023-01-19,KwaZulu-Natal,Kerosene,1031.74,1.62,Commercial,Online
+192,2023-08-14,Gauteng,Kerosene,3330.24,1.73,Commercial,Online
+193,2023-03-15,Eastern Cape,Kerosene,3807.82,1.68,Retail,Online
+194,2023-08-29,Western Cape,Diesel,1769.16,1.31,Commercial,Online
+195,2023-06-18,Eastern Cape,Diesel,3877.77,1.68,Commercial,Online
+196,2023-11-13,Gauteng,Petrol,4957.27,1.45,Commercial,Online
+197,2023-02-16,Eastern Cape,Petrol,2174.08,1.67,Retail,In-Person
+198,2023-03-27,Western Cape,Petrol,2033.62,1.76,Retail,In-Person
+199,2023-01-29,Western Cape,Diesel,4362.86,1.46,Commercial,In-Person
+200,2023-03-16,KwaZulu-Natal,Kerosene,3878.92,1.65,Commercial,Online
+201,2023-03-29,KwaZulu-Natal,Petrol,964.06,1.74,Commercial,Online
+202,2023-09-12,KwaZulu-Natal,Petrol,2773.64,1.7,Commercial,In-Person
+203,2023-08-24,Western Cape,Kerosene,1940.22,1.74,Retail,In-Person
+204,2023-05-28,KwaZulu-Natal,Petrol,2251.41,1.21,Commercial,In-Person
+205,2023-10-28,Western Cape,Kerosene,4574.22,1.25,Commercial,In-Person
+206,2023-08-22,Western Cape,Petrol,1936.91,1.77,Commercial,In-Person
+207,2023-02-24,KwaZulu-Natal,Diesel,4777.73,1.54,Commercial,In-Person
+208,2023-12-25,Western Cape,Petrol,3343.27,1.47,Commercial,In-Person
+209,2023-01-05,Gauteng,Kerosene,1819.45,1.4,Commercial,In-Person
+210,2023-04-28,Western Cape,Petrol,3526.33,1.65,Retail,In-Person
+211,2023-12-14,KwaZulu-Natal,Kerosene,4062.11,1.67,Retail,Online
+212,2023-06-08,Eastern Cape,Petrol,910.43,1.5,Commercial,Online
+213,2023-02-16,Western Cape,Diesel,759.01,1.53,Commercial,Online
+214,2023-04-13,KwaZulu-Natal,Kerosene,2486.89,1.73,Commercial,In-Person
+215,2023-03-26,Western Cape,Diesel,2079.12,1.27,Commercial,In-Person
+216,2023-02-28,Eastern Cape,Petrol,1143.46,1.66,Retail,Online
+217,2023-12-13,Eastern Cape,Kerosene,3281.98,1.26,Commercial,Online
+218,2023-07-22,Gauteng,Diesel,878.48,1.62,Retail,In-Person
+219,2023-07-08,Western Cape,Kerosene,827.43,1.69,Commercial,In-Person
+220,2023-02-25,KwaZulu-Natal,Diesel,3678.09,1.25,Retail,In-Person
+221,2023-11-09,KwaZulu-Natal,Kerosene,881.77,1.79,Retail,In-Person
+222,2023-12-25,Western Cape,Kerosene,2184.22,1.42,Commercial,Online
+223,2023-03-13,Gauteng,Petrol,4157.6,1.77,Commercial,In-Person
+224,2023-03-01,Gauteng,Petrol,4937.0,1.65,Retail,In-Person
+225,2023-08-21,Western Cape,Kerosene,2193.17,1.25,Commercial,Online
+226,2023-08-01,Gauteng,Diesel,3997.16,1.54,Commercial,In-Person
+227,2023-01-17,Western Cape,Petrol,2409.0,1.74,Commercial,In-Person
+228,2023-05-01,Western Cape,Petrol,1000.39,1.5,Commercial,In-Person
+229,2023-02-01,Eastern Cape,Diesel,551.09,1.48,Retail,Online
+230,2023-08-21,Gauteng,Kerosene,753.36,1.27,Retail,Online
+231,2023-01-26,Western Cape,Petrol,1028.87,1.59,Retail,Online
+232,2023-02-05,KwaZulu-Natal,Kerosene,3857.2,1.55,Retail,Online
+233,2023-06-18,KwaZulu-Natal,Kerosene,4829.78,1.42,Retail,In-Person
+234,2023-03-16,KwaZulu-Natal,Kerosene,1785.7,1.72,Commercial,Online
+235,2023-02-26,Gauteng,Petrol,1506.18,1.78,Retail,In-Person
+236,2023-05-02,Western Cape,Petrol,554.7,1.78,Retail,In-Person
+237,2023-01-27,KwaZulu-Natal,Kerosene,694.22,1.73,Commercial,Online
+238,2023-02-02,Eastern Cape,Diesel,2874.65,1.8,Commercial,Online
+239,2023-08-20,KwaZulu-Natal,Kerosene,832.08,1.53,Retail,In-Person
+240,2023-08-23,Gauteng,Petrol,4861.86,1.51,Commercial,In-Person
+241,2023-08-07,Gauteng,Diesel,3332.29,1.62,Commercial,Online
+242,2023-02-11,Western Cape,Kerosene,2545.43,1.58,Retail,Online
+243,2023-03-06,Western Cape,Kerosene,3129.41,1.74,Commercial,In-Person
+244,2023-11-02,Western Cape,Diesel,704.51,1.37,Commercial,Online
+245,2023-12-26,Gauteng,Kerosene,4776.85,1.73,Retail,In-Person
+246,2023-08-20,KwaZulu-Natal,Diesel,2550.46,1.57,Commercial,In-Person
+247,2023-07-24,Eastern Cape,Kerosene,1748.22,1.31,Retail,In-Person
+248,2023-08-07,Western Cape,Kerosene,2586.64,1.41,Commercial,In-Person
+249,2023-03-20,Eastern Cape,Petrol,3126.45,1.25,Retail,Online
+250,2023-02-17,Eastern Cape,Petrol,4884.78,1.79,Commercial,Online
+251,2023-10-12,Gauteng,Kerosene,3641.73,1.52,Commercial,Online
+252,2023-07-30,Western Cape,Kerosene,1892.87,1.69,Commercial,Online
+253,2023-05-28,Western Cape,Diesel,3581.29,1.3,Retail,Online
+254,2023-03-21,Eastern Cape,Petrol,4599.17,1.69,Retail,In-Person
+255,2023-10-12,Western Cape,Petrol,4774.1,1.64,Commercial,Online
+256,2023-08-08,Gauteng,Kerosene,3260.37,1.45,Commercial,Online
+257,2023-04-03,Western Cape,Kerosene,4697.28,1.72,Commercial,In-Person
+258,2023-06-29,Gauteng,Petrol,703.48,1.22,Retail,In-Person
+259,2023-02-05,KwaZulu-Natal,Kerosene,2194.09,1.69,Retail,Online
+260,2023-09-29,KwaZulu-Natal,Diesel,4942.74,1.29,Commercial,In-Person
+261,2023-06-24,KwaZulu-Natal,Diesel,3173.59,1.43,Commercial,In-Person
+262,2023-10-18,Gauteng,Petrol,4864.61,1.71,Retail,Online
+263,2023-11-13,Gauteng,Kerosene,4272.48,1.48,Retail,In-Person
+264,2023-08-15,Eastern Cape,Diesel,2366.69,1.36,Commercial,In-Person
+265,2023-05-20,KwaZulu-Natal,Kerosene,753.69,1.72,Retail,In-Person
+266,2023-08-09,Gauteng,Diesel,4158.05,1.8,Commercial,In-Person
+267,2023-01-24,KwaZulu-Natal,Diesel,4984.87,1.53,Retail,Online
+268,2023-04-15,Western Cape,Petrol,3960.44,1.77,Retail,In-Person
+269,2023-05-29,Western Cape,Petrol,4323.41,1.35,Retail,In-Person
+270,2023-08-09,KwaZulu-Natal,Petrol,2527.45,1.28,Commercial,Online
+271,2023-09-14,Western Cape,Petrol,4793.23,1.56,Commercial,Online
+272,2023-08-12,Gauteng,Diesel,1528.89,1.6,Retail,In-Person
+273,2023-10-22,Eastern Cape,Kerosene,3281.58,1.41,Commercial,In-Person
+274,2023-05-29,Gauteng,Diesel,1011.01,1.6,Retail,In-Person
+275,2023-03-29,Eastern Cape,Kerosene,2841.38,1.66,Commercial,Online
+276,2023-08-12,Gauteng,Petrol,2840.74,1.71,Commercial,In-Person
+277,2023-09-26,Gauteng,Diesel,2983.58,1.54,Commercial,In-Person
+278,2023-04-24,Western Cape,Petrol,4444.94,1.44,Retail,Online
+279,2023-09-29,KwaZulu-Natal,Diesel,1103.07,1.22,Commercial,Online
+280,2023-05-01,Gauteng,Petrol,3898.12,1.57,Commercial,Online
+281,2023-03-30,KwaZulu-Natal,Kerosene,3668.36,1.33,Retail,Online
+282,2023-11-18,Eastern Cape,Diesel,1113.67,1.21,Commercial,In-Person
+283,2023-11-18,Western Cape,Petrol,2077.64,1.55,Commercial,Online
+284,2023-08-29,Eastern Cape,Kerosene,2265.1,1.46,Commercial,In-Person
+285,2023-10-30,Gauteng,Diesel,4568.71,1.41,Retail,In-Person
+286,2023-08-25,Eastern Cape,Petrol,2812.95,1.67,Retail,In-Person
+287,2023-05-27,Gauteng,Kerosene,2284.44,1.57,Retail,In-Person
+288,2023-08-25,Gauteng,Diesel,4380.64,1.77,Retail,In-Person
+289,2023-11-06,Eastern Cape,Kerosene,1161.83,1.76,Retail,Online
+290,2023-08-19,Gauteng,Diesel,2714.52,1.35,Retail,Online
+291,2023-01-21,KwaZulu-Natal,Kerosene,2566.11,1.79,Commercial,In-Person
+292,2023-09-26,KwaZulu-Natal,Diesel,2716.78,1.4,Commercial,In-Person
+293,2023-07-18,Eastern Cape,Diesel,3350.3,1.34,Retail,In-Person
+294,2023-02-03,Western Cape,Petrol,841.38,1.28,Commercial,In-Person
+295,2023-05-10,KwaZulu-Natal,Diesel,1076.21,1.29,Retail,Online
+296,2023-06-29,Western Cape,Kerosene,1124.72,1.58,Commercial,Online
+297,2023-11-01,Gauteng,Diesel,1318.46,1.41,Commercial,In-Person
+298,2023-03-07,Gauteng,Kerosene,4535.55,1.48,Commercial,In-Person
+299,2023-01-10,Western Cape,Diesel,3504.01,1.3,Retail,Online
+300,2023-06-24,Eastern Cape,Petrol,1365.3,1.22,Retail,Online
+301,2023-03-21,Gauteng,Diesel,1260.21,1.37,Retail,Online
+302,2023-12-05,Western Cape,Kerosene,1296.55,1.25,Retail,In-Person
+303,2023-03-20,KwaZulu-Natal,Petrol,1042.86,1.48,Retail,In-Person
+304,2023-01-23,Eastern Cape,Diesel,1428.5,1.42,Retail,In-Person
+305,2023-11-09,Western Cape,Kerosene,2765.38,1.61,Commercial,Online
+306,2023-10-01,KwaZulu-Natal,Diesel,676.9,1.68,Commercial,Online
+307,2023-07-08,Eastern Cape,Diesel,3325.55,1.25,Commercial,In-Person
+308,2023-09-15,Eastern Cape,Petrol,4431.1,1.75,Retail,Online
+309,2023-05-09,Gauteng,Kerosene,774.85,1.37,Commercial,In-Person
+310,2023-10-11,Gauteng,Kerosene,4127.91,1.65,Retail,In-Person
+311,2023-02-12,KwaZulu-Natal,Diesel,1330.34,1.33,Commercial,Online
+312,2023-08-12,Gauteng,Petrol,2167.12,1.49,Commercial,In-Person
+313,2023-01-14,Eastern Cape,Petrol,3282.15,1.42,Commercial,In-Person
+314,2023-05-01,Eastern Cape,Petrol,2581.41,1.65,Commercial,Online
+315,2023-01-15,Western Cape,Petrol,665.07,1.35,Commercial,Online
+316,2023-03-12,Gauteng,Diesel,3710.07,1.74,Commercial,Online
+317,2023-12-28,Eastern Cape,Diesel,2802.55,1.52,Retail,Online
+318,2023-01-10,Western Cape,Petrol,982.27,1.47,Retail,In-Person
+319,2023-02-26,Western Cape,Petrol,2896.78,1.35,Commercial,Online
+320,2023-01-25,KwaZulu-Natal,Diesel,1711.59,1.43,Commercial,Online
+321,2023-02-26,Eastern Cape,Kerosene,590.32,1.39,Retail,Online
+322,2023-03-15,Western Cape,Diesel,1451.52,1.4,Retail,In-Person
+323,2023-05-04,Eastern Cape,Petrol,1038.93,1.73,Retail,In-Person
+324,2023-02-04,Gauteng,Diesel,3171.17,1.61,Commercial,Online
+325,2023-11-22,Eastern Cape,Diesel,4051.27,1.5,Commercial,Online
+326,2023-07-02,Gauteng,Diesel,891.14,1.52,Retail,Online
+327,2023-10-25,Western Cape,Petrol,3140.79,1.65,Retail,In-Person
+328,2023-10-07,Western Cape,Kerosene,2442.47,1.28,Retail,In-Person
+329,2023-12-23,Eastern Cape,Kerosene,1776.99,1.42,Retail,Online
+330,2023-02-02,Eastern Cape,Petrol,3406.63,1.54,Commercial,Online
+331,2023-01-23,KwaZulu-Natal,Petrol,2102.44,1.79,Commercial,In-Person
+332,2023-09-21,Eastern Cape,Kerosene,3225.99,1.34,Commercial,In-Person
+333,2023-01-19,KwaZulu-Natal,Diesel,958.02,1.29,Commercial,Online
+334,2023-12-02,Western Cape,Diesel,1606.81,1.3,Retail,In-Person
+335,2023-08-12,Eastern Cape,Kerosene,1339.55,1.37,Commercial,In-Person
+336,2023-06-23,KwaZulu-Natal,Diesel,1280.18,1.74,Commercial,In-Person
+337,2023-09-23,Western Cape,Petrol,861.05,1.51,Commercial,Online
+338,2023-08-09,KwaZulu-Natal,Kerosene,2346.79,1.79,Commercial,In-Person
+339,2023-02-22,Gauteng,Diesel,1004.18,1.44,Commercial,In-Person
+340,2023-08-17,Eastern Cape,Petrol,4862.62,1.72,Commercial,In-Person
+341,2023-08-17,Gauteng,Kerosene,4176.82,1.35,Commercial,In-Person
+342,2023-05-21,Gauteng,Petrol,1268.99,1.6,Commercial,In-Person
+343,2023-09-20,KwaZulu-Natal,Petrol,4682.19,1.53,Retail,In-Person
+344,2023-01-18,KwaZulu-Natal,Petrol,3072.26,1.37,Retail,In-Person
+345,2023-07-05,Eastern Cape,Kerosene,3962.72,1.31,Retail,Online
+346,2023-12-14,Eastern Cape,Diesel,1956.56,1.46,Commercial,In-Person
+347,2023-02-09,KwaZulu-Natal,Kerosene,2784.25,1.35,Commercial,In-Person
+348,2023-06-10,Western Cape,Petrol,1016.77,1.57,Retail,Online
+349,2023-04-06,Eastern Cape,Kerosene,1798.84,1.55,Commercial,Online
+350,2023-05-15,Western Cape,Kerosene,1194.63,1.49,Commercial,Online
+351,2023-11-10,Western Cape,Kerosene,2896.65,1.23,Commercial,Online
+352,2023-03-04,KwaZulu-Natal,Petrol,2014.72,1.28,Commercial,Online
+353,2023-08-16,Gauteng,Kerosene,785.19,1.79,Commercial,In-Person
+354,2023-12-30,Gauteng,Kerosene,1950.59,1.69,Commercial,In-Person
+355,2023-03-22,KwaZulu-Natal,Diesel,1645.88,1.61,Retail,Online
+356,2023-04-13,KwaZulu-Natal,Petrol,3921.03,1.56,Commercial,Online
+357,2023-07-04,Western Cape,Diesel,2622.09,1.45,Retail,Online
+358,2023-02-03,Western Cape,Diesel,2069.91,1.76,Commercial,In-Person
+359,2023-07-29,Gauteng,Petrol,4237.79,1.78,Commercial,Online
+360,2023-08-19,Eastern Cape,Kerosene,1059.34,1.64,Commercial,Online
+361,2023-10-10,KwaZulu-Natal,Petrol,4722.53,1.31,Commercial,Online
+362,2023-03-05,KwaZulu-Natal,Diesel,799.23,1.64,Retail,Online
+363,2023-06-15,KwaZulu-Natal,Diesel,3085.13,1.71,Commercial,Online
+364,2023-05-09,KwaZulu-Natal,Kerosene,1128.98,1.68,Commercial,Online
+365,2023-11-17,Western Cape,Kerosene,1407.32,1.3,Retail,Online
+366,2023-10-31,KwaZulu-Natal,Petrol,1239.2,1.69,Commercial,Online
+367,2023-01-15,Gauteng,Petrol,3493.39,1.51,Commercial,Online
+368,2023-10-20,Eastern Cape,Kerosene,2114.74,1.73,Retail,In-Person
+369,2023-11-18,Western Cape,Kerosene,2266.0,1.69,Commercial,In-Person
+370,2023-05-06,Eastern Cape,Diesel,2476.11,1.43,Commercial,Online
+371,2023-12-19,Gauteng,Petrol,2582.06,1.38,Commercial,In-Person
+372,2023-09-05,Eastern Cape,Petrol,3864.24,1.5,Commercial,Online
+373,2023-06-10,Western Cape,Kerosene,1544.96,1.74,Commercial,In-Person
+374,2023-03-08,Western Cape,Kerosene,2227.51,1.53,Retail,In-Person
+375,2023-05-04,Eastern Cape,Petrol,4579.12,1.57,Commercial,In-Person
+376,2023-05-07,KwaZulu-Natal,Petrol,1026.04,1.76,Retail,In-Person
+377,2023-07-16,Eastern Cape,Petrol,3324.69,1.4,Retail,In-Person
+378,2023-10-23,Western Cape,Petrol,1126.72,1.68,Retail,In-Person
+379,2023-09-21,Eastern Cape,Diesel,3290.33,1.52,Commercial,In-Person
+380,2023-01-12,Gauteng,Diesel,4522.52,1.67,Commercial,Online
+381,2023-04-21,Western Cape,Petrol,1182.54,1.39,Retail,In-Person
+382,2023-09-11,Eastern Cape,Diesel,1618.2,1.65,Retail,Online
+383,2023-08-09,KwaZulu-Natal,Diesel,650.9,1.54,Commercial,In-Person
+384,2023-07-07,Gauteng,Diesel,3931.06,1.73,Retail,Online
+385,2023-07-05,Western Cape,Petrol,2039.37,1.69,Commercial,In-Person
+386,2023-10-09,Western Cape,Kerosene,997.84,1.71,Retail,Online
+387,2023-02-19,Eastern Cape,Diesel,1073.7,1.44,Commercial,In-Person
+388,2023-03-15,KwaZulu-Natal,Kerosene,4087.83,1.29,Commercial,Online
+389,2023-01-24,Gauteng,Petrol,1531.63,1.63,Commercial,In-Person
+390,2023-09-23,Eastern Cape,Petrol,3740.16,1.58,Retail,In-Person
+391,2023-11-10,Western Cape,Petrol,3622.77,1.53,Commercial,In-Person
+392,2023-10-31,Western Cape,Kerosene,1633.1,1.41,Commercial,In-Person
+393,2023-09-01,Gauteng,Diesel,1317.19,1.75,Commercial,Online
+394,2023-08-02,Western Cape,Kerosene,3125.26,1.44,Retail,In-Person
+395,2023-05-16,KwaZulu-Natal,Kerosene,2579.03,1.77,Retail,In-Person
+396,2023-03-29,Eastern Cape,Petrol,1190.08,1.55,Retail,Online
+397,2023-10-21,Gauteng,Petrol,2776.5,1.57,Retail,In-Person
+398,2023-06-10,Eastern Cape,Petrol,581.5,1.72,Commercial,Online
+399,2023-07-30,Eastern Cape,Kerosene,4694.53,1.54,Retail,Online
+400,2023-09-23,KwaZulu-Natal,Kerosene,3634.93,1.75,Commercial,In-Person
+401,2023-09-27,Eastern Cape,Diesel,3682.57,1.29,Retail,In-Person
+402,2023-09-30,Western Cape,Kerosene,3093.3,1.56,Commercial,In-Person
+403,2023-11-09,Eastern Cape,Petrol,2408.59,1.64,Retail,In-Person
+404,2023-10-13,Western Cape,Petrol,4704.65,1.76,Commercial,In-Person
+405,2023-12-27,KwaZulu-Natal,Kerosene,2528.78,1.27,Commercial,In-Person
+406,2023-09-03,Western Cape,Kerosene,4931.79,1.7,Commercial,In-Person
+407,2023-03-04,Eastern Cape,Diesel,1060.98,1.75,Commercial,Online
+408,2023-05-29,Gauteng,Diesel,4414.53,1.51,Retail,In-Person
+409,2023-08-15,Western Cape,Kerosene,3160.74,1.44,Commercial,Online
+410,2023-04-14,Western Cape,Kerosene,746.43,1.4,Commercial,Online
+411,2023-02-25,KwaZulu-Natal,Petrol,4112.84,1.2,Retail,Online
+412,2023-11-23,KwaZulu-Natal,Petrol,2000.75,1.44,Retail,In-Person
+413,2023-06-19,Eastern Cape,Petrol,2918.28,1.75,Retail,Online
+414,2023-10-09,KwaZulu-Natal,Diesel,2058.56,1.41,Commercial,In-Person
+415,2023-11-30,KwaZulu-Natal,Diesel,3818.76,1.47,Commercial,In-Person
+416,2023-11-27,Gauteng,Petrol,1510.72,1.47,Retail,Online
+417,2023-03-31,Eastern Cape,Petrol,1133.86,1.31,Retail,In-Person
+418,2023-09-11,KwaZulu-Natal,Kerosene,2742.65,1.45,Commercial,Online
+419,2023-01-05,Western Cape,Kerosene,4616.81,1.42,Retail,In-Person
+420,2023-05-26,Eastern Cape,Kerosene,3112.65,1.58,Commercial,Online
+421,2023-09-16,Eastern Cape,Diesel,558.93,1.6,Retail,Online
+422,2023-06-19,KwaZulu-Natal,Kerosene,1301.16,1.78,Commercial,In-Person
+423,2023-04-06,Gauteng,Kerosene,1168.98,1.45,Commercial,In-Person
+424,2023-10-18,KwaZulu-Natal,Petrol,884.07,1.8,Commercial,In-Person
+425,2023-09-21,Western Cape,Petrol,2759.88,1.56,Commercial,Online
+426,2023-04-05,KwaZulu-Natal,Diesel,801.84,1.65,Commercial,Online
+427,2023-01-04,Western Cape,Diesel,1444.58,1.74,Retail,In-Person
+428,2023-05-17,Western Cape,Diesel,1423.13,1.31,Retail,In-Person
+429,2023-12-01,Western Cape,Kerosene,664.47,1.48,Retail,Online
+430,2023-12-08,Gauteng,Diesel,3041.79,1.24,Commercial,Online
+431,2023-07-27,Western Cape,Kerosene,3989.87,1.47,Retail,In-Person
+432,2023-07-08,KwaZulu-Natal,Petrol,2859.76,1.46,Retail,In-Person
+433,2023-03-20,Eastern Cape,Kerosene,2303.43,1.54,Commercial,In-Person
+434,2023-12-26,Eastern Cape,Kerosene,1198.58,1.31,Retail,Online
+435,2023-12-15,Gauteng,Kerosene,4378.04,1.77,Commercial,In-Person
+436,2023-02-09,Gauteng,Petrol,2179.89,1.36,Retail,Online
+437,2023-03-26,Western Cape,Kerosene,3398.0,1.45,Commercial,Online
+438,2023-12-15,KwaZulu-Natal,Kerosene,614.24,1.29,Commercial,Online
+439,2023-09-19,Eastern Cape,Petrol,3721.88,1.6,Commercial,Online
+440,2023-09-20,Eastern Cape,Diesel,621.93,1.33,Retail,In-Person
+441,2023-12-11,Western Cape,Kerosene,1539.84,1.6,Retail,In-Person
+442,2023-05-11,Gauteng,Kerosene,588.7,1.26,Retail,Online
+443,2023-01-24,Eastern Cape,Diesel,4099.62,1.31,Retail,Online
+444,2023-02-05,Eastern Cape,Petrol,3437.36,1.34,Commercial,In-Person
+445,2023-04-03,KwaZulu-Natal,Kerosene,947.49,1.35,Commercial,In-Person
+446,2023-07-15,Eastern Cape,Diesel,3750.2,1.71,Commercial,Online
+447,2023-12-16,KwaZulu-Natal,Kerosene,4235.99,1.44,Commercial,Online
+448,2023-04-02,Eastern Cape,Kerosene,3506.38,1.32,Retail,Online
+449,2023-01-02,Gauteng,Diesel,1819.16,1.74,Commercial,In-Person
+450,2023-09-30,Eastern Cape,Petrol,558.51,1.25,Retail,In-Person
+451,2023-06-27,KwaZulu-Natal,Diesel,1435.49,1.22,Retail,Online
+452,2023-01-17,Eastern Cape,Kerosene,1316.46,1.55,Retail,Online
+453,2023-04-16,Gauteng,Petrol,2396.41,1.74,Retail,In-Person
+454,2023-11-03,Gauteng,Petrol,4178.5,1.41,Retail,In-Person
+455,2023-08-13,KwaZulu-Natal,Kerosene,1667.41,1.43,Retail,Online
+456,2023-03-13,Western Cape,Petrol,3156.33,1.36,Commercial,In-Person
+457,2023-05-02,Western Cape,Petrol,3308.67,1.45,Retail,In-Person
+458,2023-06-03,Western Cape,Petrol,2984.21,1.46,Retail,In-Person
+459,2023-10-12,Eastern Cape,Petrol,1825.1,1.77,Commercial,In-Person
+460,2023-09-26,Western Cape,Kerosene,3936.23,1.28,Commercial,In-Person
+461,2023-03-18,Western Cape,Diesel,4408.11,1.49,Retail,In-Person
+462,2023-05-04,KwaZulu-Natal,Diesel,4525.49,1.68,Retail,In-Person
+463,2023-01-30,Eastern Cape,Diesel,2413.46,1.21,Retail,In-Person
+464,2023-05-05,Western Cape,Petrol,1709.05,1.52,Commercial,Online
+465,2023-08-19,Western Cape,Petrol,3350.65,1.35,Retail,Online
+466,2023-05-18,Eastern Cape,Kerosene,1127.1,1.7,Retail,Online
+467,2023-04-07,KwaZulu-Natal,Diesel,4929.81,1.52,Retail,In-Person
+468,2023-06-05,Gauteng,Petrol,1272.56,1.36,Retail,Online
+469,2023-09-03,KwaZulu-Natal,Kerosene,582.76,1.75,Retail,In-Person
+470,2023-05-03,Western Cape,Diesel,1029.88,1.55,Commercial,In-Person
+471,2023-10-01,Western Cape,Diesel,1733.25,1.53,Commercial,In-Person
+472,2023-09-20,Eastern Cape,Diesel,3431.39,1.7,Retail,In-Person
+473,2023-06-13,KwaZulu-Natal,Diesel,1428.9,1.21,Commercial,In-Person
+474,2023-01-24,KwaZulu-Natal,Kerosene,1115.99,1.74,Retail,Online
+475,2023-05-14,Eastern Cape,Diesel,4432.51,1.56,Retail,Online
+476,2023-06-18,KwaZulu-Natal,Diesel,3202.33,1.6,Retail,In-Person
+477,2023-10-09,Western Cape,Diesel,1289.17,1.75,Commercial,In-Person
+478,2023-08-24,KwaZulu-Natal,Kerosene,2384.47,1.43,Commercial,Online
+479,2023-03-13,Eastern Cape,Petrol,2835.13,1.23,Retail,Online
+480,2023-02-08,Gauteng,Petrol,1248.28,1.64,Commercial,Online
+481,2023-11-19,KwaZulu-Natal,Petrol,872.59,1.56,Retail,Online
+482,2023-04-22,Eastern Cape,Diesel,1604.07,1.43,Retail,In-Person
+483,2023-12-04,Eastern Cape,Petrol,1799.12,1.41,Retail,In-Person
+484,2023-01-07,Gauteng,Kerosene,3735.71,1.38,Commercial,In-Person
+485,2023-01-09,Eastern Cape,Petrol,3048.82,1.49,Retail,Online
+486,2023-09-26,KwaZulu-Natal,Petrol,3486.52,1.76,Retail,In-Person
+487,2023-07-01,Western Cape,Diesel,3796.57,1.33,Retail,In-Person
+488,2023-07-27,Eastern Cape,Kerosene,640.32,1.36,Retail,Online
+489,2023-06-03,Gauteng,Kerosene,3177.85,1.23,Retail,Online
+490,2023-07-27,Eastern Cape,Diesel,2733.65,1.56,Commercial,Online
+491,2023-11-23,Gauteng,Kerosene,2004.1,1.66,Retail,Online
+492,2023-09-13,Eastern Cape,Kerosene,979.69,1.25,Commercial,Online
+493,2023-09-28,Gauteng,Petrol,3776.85,1.5,Retail,In-Person
+494,2023-05-19,Gauteng,Petrol,3597.81,1.46,Commercial,Online
+495,2023-04-02,Western Cape,Petrol,1608.81,1.69,Retail,Online
+496,2023-12-31,Eastern Cape,Petrol,4097.37,1.62,Commercial,Online
+497,2023-10-16,KwaZulu-Natal,Kerosene,1724.65,1.55,Commercial,In-Person
+498,2023-07-16,KwaZulu-Natal,Kerosene,2124.38,1.25,Retail,In-Person
+499,2023-01-28,Gauteng,Diesel,4627.91,1.28,Retail,Online
+500,2023-06-24,Eastern Cape,Diesel,4776.07,1.47,Retail,In-Person
+501,2023-08-19,Eastern Cape,Petrol,1333.1,1.53,Commercial,In-Person
+502,2023-08-10,KwaZulu-Natal,Kerosene,4428.26,1.64,Commercial,Online
+503,2023-11-13,Western Cape,Petrol,4129.53,1.6,Retail,Online
+504,2023-05-18,KwaZulu-Natal,Diesel,3615.24,1.71,Retail,In-Person
+505,2023-06-12,Western Cape,Petrol,1623.51,1.49,Retail,Online
+506,2023-06-07,Eastern Cape,Diesel,1495.44,1.79,Commercial,Online
+507,2023-03-09,Gauteng,Petrol,4748.27,1.22,Commercial,In-Person
+508,2023-10-13,Eastern Cape,Petrol,3675.09,1.76,Retail,Online
+509,2023-07-01,Gauteng,Kerosene,1312.59,1.54,Commercial,In-Person
+510,2023-01-07,Western Cape,Diesel,4619.7,1.22,Commercial,Online
+511,2023-10-14,KwaZulu-Natal,Kerosene,3638.39,1.38,Retail,In-Person
+512,2023-03-28,KwaZulu-Natal,Diesel,4659.78,1.78,Commercial,In-Person
+513,2023-09-10,KwaZulu-Natal,Petrol,4749.2,1.48,Retail,In-Person
+514,2023-05-22,Eastern Cape,Diesel,4379.19,1.71,Commercial,Online
+515,2023-07-04,Western Cape,Petrol,1935.95,1.7,Commercial,Online
+516,2023-08-23,Gauteng,Petrol,666.53,1.56,Commercial,Online
+517,2023-07-22,Western Cape,Kerosene,1535.04,1.27,Commercial,In-Person
+518,2023-08-14,Western Cape,Diesel,846.29,1.62,Retail,In-Person
+519,2023-06-14,KwaZulu-Natal,Diesel,2029.44,1.63,Commercial,Online
+520,2023-07-23,Western Cape,Diesel,794.1,1.39,Commercial,Online
+521,2023-06-16,Eastern Cape,Diesel,2927.71,1.67,Commercial,In-Person
+522,2023-02-28,KwaZulu-Natal,Kerosene,1934.39,1.58,Retail,Online
+523,2023-08-25,KwaZulu-Natal,Diesel,4486.9,1.57,Commercial,Online
+524,2023-07-29,Eastern Cape,Petrol,1548.32,1.21,Commercial,Online
+525,2023-05-10,KwaZulu-Natal,Kerosene,4415.44,1.21,Commercial,In-Person
+526,2023-02-07,Eastern Cape,Kerosene,4436.16,1.52,Commercial,In-Person
+527,2023-10-01,Eastern Cape,Kerosene,4725.8,1.68,Retail,In-Person
+528,2023-12-26,Gauteng,Petrol,4990.7,1.41,Retail,In-Person
+529,2023-03-27,Gauteng,Kerosene,3952.35,1.44,Commercial,In-Person
+530,2023-08-09,Gauteng,Petrol,2659.44,1.58,Retail,In-Person
+531,2023-04-24,KwaZulu-Natal,Diesel,4431.55,1.79,Commercial,In-Person
+532,2023-08-26,KwaZulu-Natal,Diesel,3957.23,1.45,Retail,In-Person
+533,2023-02-23,Western Cape,Diesel,2396.11,1.64,Retail,Online
+534,2023-03-14,Western Cape,Diesel,1574.5,1.27,Commercial,In-Person
+535,2023-04-16,Eastern Cape,Diesel,2095.8,1.37,Commercial,Online
+536,2023-08-13,Eastern Cape,Diesel,1833.39,1.34,Retail,In-Person
+537,2023-01-23,Gauteng,Petrol,689.42,1.21,Commercial,Online
+538,2023-12-13,KwaZulu-Natal,Kerosene,4944.75,1.46,Retail,Online
+539,2023-10-10,KwaZulu-Natal,Diesel,2229.47,1.61,Commercial,In-Person
+540,2023-04-29,Eastern Cape,Kerosene,1482.14,1.77,Retail,Online
+541,2023-11-24,Eastern Cape,Diesel,4038.55,1.25,Retail,Online
+542,2023-08-19,Eastern Cape,Diesel,2379.11,1.73,Retail,Online
+543,2023-04-16,Western Cape,Kerosene,4751.29,1.48,Retail,Online
+544,2023-10-02,KwaZulu-Natal,Diesel,3260.35,1.3,Commercial,Online
+545,2023-08-23,Gauteng,Diesel,4960.26,1.34,Commercial,In-Person
+546,2023-11-02,Eastern Cape,Kerosene,4742.29,1.59,Commercial,Online
+547,2023-06-28,Western Cape,Diesel,3234.82,1.51,Retail,In-Person
+548,2023-11-11,Gauteng,Kerosene,1538.01,1.31,Retail,In-Person
+549,2023-03-02,KwaZulu-Natal,Diesel,1492.19,1.31,Retail,Online
+550,2023-07-11,KwaZulu-Natal,Kerosene,4008.13,1.41,Commercial,In-Person
+551,2023-11-02,KwaZulu-Natal,Kerosene,760.29,1.78,Commercial,In-Person
+552,2023-04-06,Eastern Cape,Kerosene,4477.04,1.76,Retail,Online
+553,2023-09-08,Western Cape,Petrol,4977.09,1.3,Retail,In-Person
+554,2023-08-19,Gauteng,Diesel,2283.09,1.65,Retail,In-Person
+555,2023-03-11,KwaZulu-Natal,Diesel,3632.09,1.29,Commercial,In-Person
+556,2023-12-17,Eastern Cape,Diesel,4171.25,1.33,Commercial,In-Person
+557,2023-03-27,Gauteng,Kerosene,1507.18,1.52,Retail,Online
+558,2023-05-30,Gauteng,Diesel,3168.23,1.55,Retail,In-Person
+559,2023-03-28,Eastern Cape,Kerosene,911.69,1.73,Commercial,Online
+560,2023-10-21,Gauteng,Diesel,1695.2,1.28,Commercial,Online
+561,2023-08-14,KwaZulu-Natal,Diesel,4499.37,1.77,Retail,Online
+562,2023-06-02,Gauteng,Diesel,4379.57,1.69,Commercial,In-Person
+563,2023-02-14,Eastern Cape,Petrol,3448.59,1.53,Retail,Online
+564,2023-10-29,Western Cape,Kerosene,891.44,1.45,Commercial,Online
+565,2023-11-12,KwaZulu-Natal,Petrol,2177.1,1.36,Retail,Online
+566,2023-10-19,Western Cape,Kerosene,3755.39,1.5,Commercial,Online
+567,2023-06-15,Western Cape,Diesel,864.71,1.33,Commercial,Online
+568,2023-03-11,Eastern Cape,Petrol,3574.66,1.25,Commercial,Online
+569,2023-12-26,KwaZulu-Natal,Petrol,4330.43,1.5,Retail,In-Person
+570,2023-05-07,Eastern Cape,Diesel,2662.64,1.56,Retail,In-Person
+571,2023-11-18,Eastern Cape,Diesel,4211.06,1.41,Commercial,Online
+572,2023-11-21,Gauteng,Diesel,3551.07,1.54,Commercial,In-Person
+573,2023-08-21,Eastern Cape,Diesel,1701.63,1.73,Retail,Online
+574,2023-08-23,Western Cape,Petrol,4088.42,1.6,Commercial,Online
+575,2023-08-08,KwaZulu-Natal,Diesel,4327.62,1.72,Commercial,In-Person
+576,2023-05-26,Western Cape,Kerosene,3687.63,1.7,Retail,In-Person
+577,2023-06-25,Gauteng,Petrol,3638.62,1.61,Retail,In-Person
+578,2023-01-09,Gauteng,Petrol,3283.75,1.65,Commercial,In-Person
+579,2023-01-01,Eastern Cape,Petrol,1213.72,1.73,Retail,In-Person
+580,2023-03-23,Western Cape,Petrol,4423.3,1.22,Commercial,In-Person
+581,2023-02-12,Western Cape,Kerosene,4216.18,1.28,Retail,Online
+582,2023-07-22,Western Cape,Kerosene,2008.03,1.65,Retail,In-Person
+583,2023-12-02,Gauteng,Kerosene,1223.42,1.69,Retail,Online
+584,2023-04-20,Eastern Cape,Petrol,4244.6,1.5,Retail,Online
+585,2023-09-23,Eastern Cape,Petrol,528.74,1.37,Retail,In-Person
+586,2023-03-03,Eastern Cape,Kerosene,3276.17,1.79,Retail,In-Person
+587,2023-02-06,KwaZulu-Natal,Diesel,3343.16,1.36,Retail,Online
+588,2023-02-22,Western Cape,Diesel,3353.03,1.52,Commercial,Online
+589,2023-07-15,KwaZulu-Natal,Kerosene,4009.3,1.26,Retail,Online
+590,2023-09-29,Gauteng,Kerosene,3924.63,1.52,Retail,In-Person
+591,2023-06-29,KwaZulu-Natal,Kerosene,4833.46,1.41,Retail,In-Person
+592,2023-11-12,Eastern Cape,Petrol,3346.8,1.76,Retail,Online
+593,2023-03-13,Gauteng,Kerosene,961.29,1.76,Commercial,In-Person
+594,2023-08-08,Western Cape,Petrol,3595.49,1.24,Retail,In-Person
+595,2023-11-27,Gauteng,Petrol,1854.34,1.62,Commercial,Online
+596,2023-12-04,Western Cape,Petrol,803.08,1.55,Retail,In-Person
+597,2023-06-01,Gauteng,Petrol,2056.47,1.57,Commercial,In-Person
+598,2023-02-27,KwaZulu-Natal,Diesel,705.84,1.72,Retail,Online
+599,2023-07-04,Western Cape,Petrol,4880.7,1.78,Commercial,In-Person
+600,2023-07-07,KwaZulu-Natal,Diesel,3873.43,1.28,Retail,Online
+601,2023-10-28,Gauteng,Petrol,3912.18,1.21,Commercial,Online
+602,2023-01-21,Gauteng,Diesel,599.56,1.39,Commercial,In-Person
+603,2023-08-05,Eastern Cape,Petrol,2698.89,1.66,Retail,In-Person
+604,2023-02-12,Western Cape,Petrol,3574.83,1.47,Retail,Online
+605,2023-10-02,Western Cape,Diesel,1731.32,1.8,Retail,In-Person
+606,2023-12-24,Eastern Cape,Kerosene,2417.82,1.47,Retail,Online
+607,2023-05-06,Gauteng,Diesel,1236.31,1.68,Retail,In-Person
+608,2023-11-10,Gauteng,Diesel,3621.57,1.33,Retail,Online
+609,2023-01-07,KwaZulu-Natal,Kerosene,870.71,1.61,Retail,Online
+610,2023-09-12,Western Cape,Kerosene,3445.3,1.36,Commercial,Online
+611,2023-07-10,KwaZulu-Natal,Kerosene,4778.89,1.29,Commercial,Online
+612,2023-01-16,Western Cape,Diesel,2445.51,1.77,Commercial,Online
+613,2023-05-15,Gauteng,Diesel,2388.77,1.58,Commercial,In-Person
+614,2023-01-29,Eastern Cape,Kerosene,2289.17,1.36,Retail,In-Person
+615,2023-03-22,Western Cape,Petrol,4927.9,1.45,Retail,Online
+616,2023-09-18,Gauteng,Petrol,4523.45,1.34,Retail,Online
+617,2023-01-24,Eastern Cape,Diesel,1458.97,1.22,Commercial,Online
+618,2023-04-02,Gauteng,Kerosene,3432.5,1.42,Commercial,Online
+619,2023-06-14,KwaZulu-Natal,Diesel,4389.61,1.48,Commercial,In-Person
+620,2023-02-09,Western Cape,Petrol,4856.87,1.31,Retail,Online
+621,2023-04-25,Gauteng,Diesel,4408.8,1.67,Retail,In-Person
+622,2023-05-25,Western Cape,Diesel,3969.15,1.71,Retail,In-Person
+623,2023-01-05,Western Cape,Petrol,3924.61,1.58,Commercial,In-Person
+624,2023-11-15,KwaZulu-Natal,Diesel,1090.6,1.22,Commercial,In-Person
+625,2023-04-11,KwaZulu-Natal,Petrol,4643.82,1.57,Retail,In-Person
+626,2023-01-13,KwaZulu-Natal,Kerosene,4084.42,1.49,Commercial,Online
+627,2023-06-21,Gauteng,Kerosene,1027.89,1.28,Commercial,In-Person
+628,2023-02-23,KwaZulu-Natal,Kerosene,3585.04,1.46,Retail,In-Person
+629,2023-09-09,Gauteng,Petrol,1402.36,1.49,Commercial,Online
+630,2023-01-23,KwaZulu-Natal,Kerosene,788.94,1.55,Commercial,In-Person
+631,2023-08-23,Gauteng,Kerosene,1710.47,1.68,Retail,Online
+632,2023-11-23,Eastern Cape,Petrol,1896.63,1.47,Retail,In-Person
+633,2023-12-06,KwaZulu-Natal,Petrol,552.29,1.24,Commercial,In-Person
+634,2023-06-11,Eastern Cape,Kerosene,2266.22,1.49,Commercial,In-Person
+635,2023-08-20,Western Cape,Petrol,3200.09,1.37,Retail,Online
+636,2023-03-11,Gauteng,Petrol,3627.42,1.72,Retail,Online
+637,2023-08-19,Eastern Cape,Diesel,4009.33,1.22,Commercial,Online
+638,2023-10-02,Western Cape,Petrol,2662.28,1.26,Commercial,In-Person
+639,2023-08-26,Western Cape,Petrol,1589.2,1.79,Retail,Online
+640,2023-12-18,Western Cape,Kerosene,1141.23,1.5,Retail,Online
+641,2023-06-17,KwaZulu-Natal,Petrol,3281.7,1.62,Retail,In-Person
+642,2023-07-22,Gauteng,Kerosene,3018.42,1.21,Commercial,In-Person
+643,2023-03-31,Gauteng,Diesel,1969.08,1.51,Commercial,Online
+644,2023-02-18,Eastern Cape,Petrol,895.4,1.41,Retail,Online
+645,2023-01-07,Gauteng,Petrol,649.41,1.25,Retail,Online
+646,2023-07-25,Western Cape,Kerosene,2286.15,1.28,Retail,In-Person
+647,2023-02-08,Gauteng,Petrol,3053.93,1.61,Retail,In-Person
+648,2023-03-07,Gauteng,Diesel,4102.64,1.32,Retail,Online
+649,2023-08-25,Gauteng,Petrol,1253.67,1.26,Commercial,In-Person
+650,2023-09-12,Gauteng,Diesel,3363.94,1.62,Commercial,Online
+651,2023-07-01,KwaZulu-Natal,Petrol,642.14,1.76,Commercial,In-Person
+652,2023-08-17,KwaZulu-Natal,Petrol,733.87,1.52,Retail,In-Person
+653,2023-09-13,Eastern Cape,Kerosene,3690.77,1.72,Commercial,Online
+654,2023-02-14,Western Cape,Diesel,3713.39,1.68,Retail,In-Person
+655,2023-04-13,KwaZulu-Natal,Kerosene,2027.53,1.69,Retail,In-Person
+656,2023-07-03,Eastern Cape,Kerosene,860.52,1.74,Commercial,In-Person
+657,2023-10-17,Western Cape,Diesel,2964.17,1.69,Commercial,Online
+658,2023-01-14,Western Cape,Kerosene,2535.43,1.59,Retail,Online
+659,2023-05-24,Gauteng,Diesel,2868.81,1.64,Commercial,Online
+660,2023-03-23,Gauteng,Petrol,867.33,1.24,Retail,In-Person
+661,2023-10-01,Gauteng,Petrol,1611.96,1.3,Commercial,In-Person
+662,2023-03-30,KwaZulu-Natal,Petrol,4423.03,1.33,Commercial,In-Person
+663,2023-10-30,Gauteng,Kerosene,4891.39,1.4,Commercial,Online
+664,2023-10-16,KwaZulu-Natal,Diesel,1319.53,1.67,Commercial,Online
+665,2023-09-09,Gauteng,Petrol,3464.18,1.5,Retail,Online
+666,2023-11-05,KwaZulu-Natal,Petrol,2999.14,1.63,Commercial,Online
+667,2023-06-19,KwaZulu-Natal,Petrol,1528.05,1.8,Commercial,Online
+668,2023-06-15,Gauteng,Petrol,4886.57,1.59,Retail,Online
+669,2023-02-26,Western Cape,Petrol,1397.94,1.61,Commercial,In-Person
+670,2023-10-28,Gauteng,Diesel,824.89,1.22,Commercial,In-Person
+671,2023-03-11,KwaZulu-Natal,Kerosene,1659.57,1.48,Commercial,In-Person
+672,2023-11-29,Western Cape,Petrol,4407.23,1.64,Commercial,Online
+673,2023-12-07,KwaZulu-Natal,Diesel,3842.18,1.46,Commercial,In-Person
+674,2023-03-07,KwaZulu-Natal,Kerosene,2056.71,1.42,Retail,In-Person
+675,2023-10-18,Gauteng,Petrol,4944.42,1.22,Commercial,Online
+676,2023-11-24,Gauteng,Diesel,4401.64,1.55,Retail,In-Person
+677,2023-02-09,KwaZulu-Natal,Diesel,2473.77,1.64,Commercial,Online
+678,2023-11-22,Gauteng,Kerosene,2690.01,1.72,Commercial,In-Person
+679,2023-01-06,Western Cape,Petrol,4553.16,1.45,Retail,Online
+680,2023-06-29,Western Cape,Petrol,1745.73,1.56,Retail,Online
+681,2023-07-17,Eastern Cape,Kerosene,4605.64,1.33,Commercial,Online
+682,2023-07-31,Eastern Cape,Diesel,3303.35,1.58,Commercial,In-Person
+683,2023-02-21,Eastern Cape,Kerosene,3799.01,1.28,Retail,Online
+684,2023-08-20,Gauteng,Petrol,3721.21,1.75,Commercial,Online
+685,2023-06-13,Western Cape,Petrol,1308.57,1.34,Retail,In-Person
+686,2023-03-29,Eastern Cape,Petrol,4871.28,1.31,Retail,Online
+687,2023-06-23,Eastern Cape,Kerosene,4344.73,1.5,Retail,In-Person
+688,2023-12-01,KwaZulu-Natal,Kerosene,1612.54,1.72,Commercial,Online
+689,2023-01-28,Gauteng,Diesel,2503.87,1.51,Retail,Online
+690,2023-07-29,Western Cape,Kerosene,2116.55,1.56,Commercial,In-Person
+691,2023-05-02,Gauteng,Petrol,1235.86,1.43,Commercial,In-Person
+692,2023-03-20,Gauteng,Diesel,4862.36,1.35,Retail,In-Person
+693,2023-02-14,Western Cape,Kerosene,3455.31,1.4,Commercial,Online
+694,2023-02-19,Gauteng,Petrol,3980.63,1.28,Retail,In-Person
+695,2023-02-11,Eastern Cape,Petrol,4864.19,1.47,Commercial,In-Person
+696,2023-08-30,Eastern Cape,Kerosene,1562.23,1.24,Commercial,Online
+697,2023-11-25,Eastern Cape,Petrol,1263.91,1.51,Commercial,In-Person
+698,2023-07-09,KwaZulu-Natal,Diesel,2016.51,1.7,Retail,In-Person
+699,2023-08-14,Eastern Cape,Diesel,2438.99,1.35,Retail,In-Person
+700,2023-10-16,Gauteng,Petrol,3277.15,1.62,Retail,Online
+701,2023-12-09,Western Cape,Kerosene,1251.69,1.3,Commercial,Online
+702,2023-10-11,Gauteng,Diesel,665.02,1.64,Commercial,In-Person
+703,2023-10-21,KwaZulu-Natal,Diesel,3487.12,1.48,Commercial,Online
+704,2023-07-22,Gauteng,Kerosene,4298.77,1.68,Retail,Online
+705,2023-08-18,KwaZulu-Natal,Petrol,3134.09,1.72,Retail,Online
+706,2023-03-06,Gauteng,Diesel,1426.29,1.27,Retail,In-Person
+707,2023-04-14,KwaZulu-Natal,Kerosene,1713.87,1.23,Commercial,In-Person
+708,2023-02-04,Gauteng,Diesel,2890.26,1.76,Commercial,In-Person
+709,2023-05-22,Eastern Cape,Petrol,677.05,1.27,Commercial,Online
+710,2023-08-01,KwaZulu-Natal,Petrol,2534.9,1.76,Retail,Online
+711,2023-10-16,Gauteng,Diesel,1922.7,1.5,Commercial,In-Person
+712,2023-05-16,Eastern Cape,Kerosene,687.08,1.29,Commercial,In-Person
+713,2023-01-20,KwaZulu-Natal,Diesel,4939.84,1.78,Commercial,Online
+714,2023-11-13,Eastern Cape,Petrol,522.23,1.77,Commercial,In-Person
+715,2023-12-20,KwaZulu-Natal,Petrol,3376.04,1.72,Commercial,In-Person
+716,2023-07-10,Gauteng,Diesel,2546.33,1.51,Commercial,In-Person
+717,2023-05-24,Eastern Cape,Kerosene,2699.81,1.6,Retail,Online
+718,2023-03-10,Western Cape,Kerosene,1128.43,1.22,Commercial,In-Person
+719,2023-05-18,Eastern Cape,Kerosene,1885.68,1.62,Retail,Online
+720,2023-08-15,KwaZulu-Natal,Diesel,1408.34,1.6,Commercial,In-Person
+721,2023-01-29,KwaZulu-Natal,Petrol,4864.6,1.26,Commercial,In-Person
+722,2023-03-11,Gauteng,Petrol,3526.71,1.47,Retail,Online
+723,2023-01-30,KwaZulu-Natal,Petrol,4406.64,1.31,Commercial,Online
+724,2023-07-04,KwaZulu-Natal,Diesel,3616.82,1.7,Commercial,In-Person
+725,2023-09-16,Eastern Cape,Kerosene,4750.76,1.61,Retail,Online
+726,2023-05-04,Western Cape,Diesel,2737.29,1.57,Commercial,Online
+727,2023-08-31,Western Cape,Diesel,4410.07,1.54,Retail,In-Person
+728,2023-12-19,Gauteng,Diesel,636.74,1.76,Retail,In-Person
+729,2023-01-26,KwaZulu-Natal,Kerosene,3602.87,1.61,Retail,Online
+730,2023-11-28,KwaZulu-Natal,Kerosene,1470.54,1.6,Retail,In-Person
+731,2023-11-30,Eastern Cape,Kerosene,2272.39,1.59,Retail,Online
+732,2023-08-31,KwaZulu-Natal,Kerosene,979.67,1.59,Retail,Online
+733,2023-04-25,Western Cape,Kerosene,4997.36,1.23,Commercial,In-Person
+734,2023-08-05,Eastern Cape,Diesel,4897.28,1.44,Commercial,In-Person
+735,2023-04-22,Eastern Cape,Diesel,4418.39,1.67,Commercial,Online
+736,2023-01-04,Western Cape,Kerosene,3051.57,1.64,Commercial,In-Person
+737,2023-12-17,Gauteng,Diesel,4453.32,1.44,Retail,In-Person
+738,2023-05-22,Western Cape,Diesel,1971.65,1.6,Commercial,In-Person
+739,2023-04-07,KwaZulu-Natal,Kerosene,4135.31,1.66,Retail,Online
+740,2023-11-04,Eastern Cape,Kerosene,4090.16,1.46,Commercial,Online
+741,2023-01-14,Eastern Cape,Diesel,4180.25,1.27,Commercial,In-Person
+742,2023-07-27,Eastern Cape,Kerosene,2950.2,1.2,Retail,Online
+743,2023-06-25,KwaZulu-Natal,Kerosene,1960.64,1.42,Commercial,In-Person
+744,2023-09-17,Western Cape,Petrol,2282.78,1.62,Retail,In-Person
+745,2023-02-19,Eastern Cape,Petrol,2248.51,1.47,Commercial,Online
+746,2023-12-15,Western Cape,Kerosene,1568.95,1.42,Retail,Online
+747,2023-07-01,KwaZulu-Natal,Kerosene,1522.71,1.24,Commercial,In-Person
+748,2023-06-19,Western Cape,Diesel,3215.52,1.6,Commercial,In-Person
+749,2023-03-02,Eastern Cape,Petrol,3287.71,1.48,Retail,In-Person
+750,2023-04-10,Gauteng,Kerosene,2209.04,1.72,Commercial,In-Person
+751,2023-07-31,Gauteng,Petrol,2835.87,1.49,Retail,Online
+752,2023-06-25,Eastern Cape,Kerosene,615.39,1.4,Commercial,Online
+753,2023-06-11,KwaZulu-Natal,Petrol,2210.88,1.44,Commercial,In-Person
+754,2023-11-20,KwaZulu-Natal,Diesel,3110.78,1.52,Retail,Online
+755,2023-08-20,Western Cape,Petrol,3235.57,1.66,Retail,Online
+756,2023-09-08,Gauteng,Petrol,4158.44,1.63,Commercial,In-Person
+757,2023-07-26,Eastern Cape,Diesel,4799.86,1.21,Commercial,Online
+758,2023-01-20,KwaZulu-Natal,Kerosene,1381.0,1.2,Commercial,Online
+759,2023-06-14,KwaZulu-Natal,Petrol,3413.64,1.74,Retail,Online
+760,2023-04-26,Western Cape,Diesel,1595.67,1.76,Retail,Online
+761,2023-07-16,Western Cape,Petrol,771.2,1.76,Retail,Online
+762,2023-06-02,Western Cape,Diesel,2082.3,1.26,Commercial,In-Person
+763,2023-12-18,KwaZulu-Natal,Diesel,2686.42,1.35,Commercial,In-Person
+764,2023-04-07,KwaZulu-Natal,Diesel,1781.93,1.38,Retail,Online
+765,2023-04-25,KwaZulu-Natal,Petrol,4113.62,1.52,Retail,Online
+766,2023-03-05,Western Cape,Kerosene,1900.88,1.57,Retail,In-Person
+767,2023-11-24,Western Cape,Kerosene,3722.68,1.36,Retail,Online
+768,2023-12-05,Gauteng,Kerosene,2360.97,1.27,Retail,Online
+769,2023-12-20,Gauteng,Diesel,1315.17,1.61,Commercial,In-Person
+770,2023-03-05,Western Cape,Diesel,1316.47,1.52,Retail,Online
+771,2023-12-22,Gauteng,Diesel,3690.71,1.26,Commercial,Online
+772,2023-12-06,Western Cape,Kerosene,3052.9,1.35,Retail,In-Person
+773,2023-02-23,Gauteng,Diesel,4833.17,1.49,Retail,Online
+774,2023-09-12,KwaZulu-Natal,Kerosene,4126.97,1.53,Retail,In-Person
+775,2023-09-25,KwaZulu-Natal,Diesel,695.36,1.58,Commercial,In-Person
+776,2023-03-24,Gauteng,Kerosene,4781.32,1.56,Commercial,Online
+777,2023-12-19,Eastern Cape,Diesel,4186.35,1.73,Retail,Online
+778,2023-01-07,Gauteng,Petrol,1526.36,1.33,Commercial,Online
+779,2023-02-16,Gauteng,Kerosene,3249.41,1.45,Retail,In-Person
+780,2023-11-26,KwaZulu-Natal,Diesel,4279.38,1.74,Commercial,In-Person
+781,2023-08-26,Gauteng,Petrol,2090.4,1.34,Retail,Online
+782,2023-05-29,Western Cape,Kerosene,4012.36,1.36,Commercial,In-Person
+783,2023-03-01,Gauteng,Petrol,4201.76,1.45,Retail,Online
+784,2023-12-06,KwaZulu-Natal,Diesel,3503.97,1.26,Commercial,In-Person
+785,2023-11-15,Western Cape,Kerosene,3307.37,1.47,Retail,In-Person
+786,2023-06-25,KwaZulu-Natal,Petrol,3139.74,1.3,Commercial,In-Person
+787,2023-08-22,Western Cape,Diesel,3815.93,1.72,Commercial,In-Person
+788,2023-11-29,KwaZulu-Natal,Petrol,1475.33,1.26,Retail,Online
+789,2023-03-23,Gauteng,Diesel,606.37,1.59,Commercial,In-Person
+790,2023-04-03,Eastern Cape,Diesel,3231.92,1.53,Retail,Online
+791,2023-09-05,Eastern Cape,Petrol,1543.76,1.43,Commercial,In-Person
+792,2023-01-24,Gauteng,Diesel,3175.14,1.5,Commercial,Online
+793,2023-12-27,KwaZulu-Natal,Kerosene,4945.03,1.28,Commercial,Online
+794,2023-08-10,KwaZulu-Natal,Diesel,3628.15,1.44,Commercial,In-Person
+795,2023-03-18,Gauteng,Petrol,2426.9,1.63,Retail,In-Person
+796,2023-09-11,KwaZulu-Natal,Petrol,3615.96,1.79,Commercial,In-Person
+797,2023-05-04,Western Cape,Diesel,1077.77,1.26,Retail,Online
+798,2023-10-09,Eastern Cape,Diesel,3759.52,1.55,Retail,Online
+799,2023-08-24,Eastern Cape,Kerosene,1733.72,1.25,Commercial,Online
+800,2023-09-13,Eastern Cape,Diesel,885.46,1.74,Retail,In-Person
+801,2023-12-01,Gauteng,Petrol,1363.4,1.39,Commercial,In-Person
+802,2023-01-19,Gauteng,Petrol,1519.95,1.41,Commercial,Online
+803,2023-12-02,Eastern Cape,Diesel,812.41,1.51,Commercial,Online
+804,2023-04-25,Eastern Cape,Diesel,804.26,1.68,Commercial,In-Person
+805,2023-08-20,Gauteng,Petrol,1551.7,1.52,Retail,Online
+806,2023-06-24,Western Cape,Kerosene,4460.36,1.59,Commercial,In-Person
+807,2023-12-26,Gauteng,Petrol,2898.31,1.39,Retail,In-Person
+808,2023-03-13,Eastern Cape,Petrol,1998.51,1.6,Commercial,Online
+809,2023-04-07,Gauteng,Diesel,4973.63,1.6,Retail,In-Person
+810,2023-04-08,Western Cape,Petrol,3010.03,1.64,Commercial,Online
+811,2023-11-21,Gauteng,Diesel,2593.43,1.24,Commercial,Online
+812,2023-09-13,Gauteng,Kerosene,3030.34,1.77,Retail,In-Person
+813,2023-10-27,Eastern Cape,Kerosene,1288.86,1.61,Retail,Online
+814,2023-03-07,Gauteng,Diesel,1404.2,1.52,Commercial,In-Person
+815,2023-08-03,KwaZulu-Natal,Diesel,935.04,1.47,Commercial,In-Person
+816,2023-05-31,Eastern Cape,Petrol,3902.73,1.41,Retail,In-Person
+817,2023-11-05,Western Cape,Kerosene,3492.1,1.68,Commercial,Online
+818,2023-04-13,KwaZulu-Natal,Kerosene,4672.3,1.34,Commercial,In-Person
+819,2023-12-11,KwaZulu-Natal,Kerosene,2296.92,1.29,Retail,In-Person
+820,2023-12-30,Gauteng,Diesel,4966.18,1.76,Commercial,In-Person
+821,2023-12-12,Western Cape,Diesel,2929.81,1.71,Retail,Online
+822,2023-01-13,Eastern Cape,Petrol,2844.31,1.57,Retail,Online
+823,2023-04-13,Western Cape,Petrol,901.06,1.65,Commercial,In-Person
+824,2023-03-16,Gauteng,Kerosene,1074.71,1.7,Commercial,Online
+825,2023-10-05,Gauteng,Diesel,4019.13,1.63,Commercial,Online
+826,2023-11-12,KwaZulu-Natal,Kerosene,662.72,1.38,Commercial,Online
+827,2023-09-19,Western Cape,Kerosene,1684.01,1.42,Retail,In-Person
+828,2023-07-18,Eastern Cape,Kerosene,894.39,1.76,Commercial,Online
+829,2023-01-07,Western Cape,Petrol,2992.11,1.38,Commercial,Online
+830,2023-11-21,Western Cape,Kerosene,2286.42,1.47,Retail,Online
+831,2023-05-31,Eastern Cape,Petrol,3202.67,1.51,Retail,Online
+832,2023-03-30,Gauteng,Diesel,4637.26,1.5,Retail,In-Person
+833,2023-05-23,Western Cape,Petrol,4964.71,1.71,Retail,In-Person
+834,2023-01-03,Western Cape,Diesel,1438.3,1.76,Retail,Online
+835,2023-03-20,Western Cape,Kerosene,1023.65,1.69,Retail,In-Person
+836,2023-09-09,Western Cape,Petrol,2212.8,1.73,Commercial,Online
+837,2023-04-05,Gauteng,Kerosene,4406.26,1.68,Retail,In-Person
+838,2023-10-06,Eastern Cape,Petrol,4055.14,1.38,Commercial,Online
+839,2023-04-20,Western Cape,Diesel,864.14,1.44,Commercial,In-Person
+840,2023-04-22,Eastern Cape,Kerosene,1280.86,1.62,Retail,Online
+841,2023-12-09,Western Cape,Diesel,2057.45,1.79,Retail,Online
+842,2023-01-21,Western Cape,Diesel,3384.37,1.69,Retail,In-Person
+843,2023-05-12,Western Cape,Petrol,1096.36,1.72,Commercial,In-Person
+844,2023-09-07,Gauteng,Diesel,4652.41,1.49,Retail,In-Person
+845,2023-09-21,Gauteng,Petrol,3228.14,1.66,Retail,Online
+846,2023-11-17,Gauteng,Petrol,1286.77,1.5,Retail,In-Person
+847,2023-02-23,KwaZulu-Natal,Kerosene,2293.98,1.29,Commercial,Online
+848,2023-12-18,KwaZulu-Natal,Petrol,2153.9,1.24,Commercial,In-Person
+849,2023-01-20,Gauteng,Petrol,616.15,1.28,Retail,Online
+850,2023-05-09,Gauteng,Kerosene,4834.02,1.53,Retail,In-Person
+851,2023-07-28,Eastern Cape,Diesel,4846.2,1.46,Commercial,In-Person
+852,2023-06-11,Gauteng,Diesel,1903.17,1.5,Retail,Online
+853,2023-11-25,Gauteng,Kerosene,2477.8,1.26,Retail,Online
+854,2023-07-03,Gauteng,Diesel,3383.72,1.33,Commercial,Online
+855,2023-05-25,Eastern Cape,Diesel,3288.15,1.59,Commercial,Online
+856,2023-08-31,KwaZulu-Natal,Kerosene,1184.11,1.24,Retail,Online
+857,2023-07-20,Western Cape,Kerosene,4013.43,1.48,Retail,In-Person
+858,2023-12-13,Western Cape,Petrol,761.74,1.8,Retail,Online
+859,2023-01-22,Gauteng,Kerosene,760.01,1.62,Commercial,Online
+860,2023-06-06,KwaZulu-Natal,Kerosene,4926.56,1.34,Commercial,Online
+861,2023-07-31,KwaZulu-Natal,Petrol,1140.12,1.27,Retail,Online
+862,2023-11-12,Western Cape,Petrol,1864.74,1.26,Retail,Online
+863,2023-12-10,Gauteng,Kerosene,3614.73,1.24,Commercial,Online
+864,2023-05-29,Gauteng,Diesel,2792.4,1.8,Retail,Online
+865,2023-10-25,Eastern Cape,Diesel,4162.87,1.57,Commercial,Online
+866,2023-12-10,KwaZulu-Natal,Petrol,1878.14,1.57,Commercial,Online
+867,2023-04-10,Western Cape,Diesel,2871.69,1.46,Commercial,In-Person
+868,2023-11-12,Western Cape,Kerosene,1088.2,1.73,Retail,In-Person
+869,2023-06-11,Eastern Cape,Petrol,2524.03,1.32,Retail,In-Person
+870,2023-05-07,KwaZulu-Natal,Kerosene,2154.92,1.45,Commercial,In-Person
+871,2023-07-04,KwaZulu-Natal,Kerosene,4223.92,1.64,Commercial,In-Person
+872,2023-08-25,Eastern Cape,Diesel,3961.87,1.21,Commercial,In-Person
+873,2023-10-10,Gauteng,Petrol,2372.69,1.49,Retail,In-Person
+874,2023-03-13,KwaZulu-Natal,Diesel,586.37,1.36,Retail,Online
+875,2023-01-10,Gauteng,Kerosene,3921.3,1.28,Commercial,Online
+876,2023-01-19,Western Cape,Kerosene,2908.9,1.33,Commercial,Online
+877,2023-07-07,Eastern Cape,Petrol,554.54,1.34,Commercial,Online
+878,2023-08-26,Gauteng,Diesel,4891.43,1.68,Commercial,Online
+879,2023-12-06,KwaZulu-Natal,Kerosene,4818.09,1.49,Retail,Online
+880,2023-08-17,KwaZulu-Natal,Petrol,993.81,1.53,Retail,In-Person
+881,2023-07-03,Gauteng,Petrol,2544.7,1.71,Commercial,Online
+882,2023-02-02,Western Cape,Diesel,941.37,1.49,Retail,Online
+883,2023-12-09,KwaZulu-Natal,Kerosene,1175.22,1.39,Commercial,In-Person
+884,2023-08-29,Eastern Cape,Petrol,3818.11,1.49,Retail,In-Person
+885,2023-02-22,Western Cape,Kerosene,2191.5,1.44,Commercial,Online
+886,2023-07-12,Eastern Cape,Diesel,2567.51,1.67,Retail,In-Person
+887,2023-07-12,KwaZulu-Natal,Kerosene,4514.38,1.77,Commercial,In-Person
+888,2023-06-26,Eastern Cape,Diesel,4041.07,1.39,Retail,Online
+889,2023-08-14,KwaZulu-Natal,Petrol,3596.61,1.46,Retail,In-Person
+890,2023-04-19,KwaZulu-Natal,Petrol,1646.02,1.7,Retail,In-Person
+891,2023-11-05,Gauteng,Kerosene,672.92,1.74,Retail,In-Person
+892,2023-06-19,Gauteng,Diesel,2576.65,1.58,Commercial,In-Person
+893,2023-04-18,KwaZulu-Natal,Kerosene,3467.09,1.74,Commercial,Online
+894,2023-05-05,Gauteng,Petrol,3365.01,1.57,Retail,Online
+895,2023-11-19,Gauteng,Kerosene,799.93,1.51,Retail,Online
+896,2023-03-27,Western Cape,Petrol,1175.76,1.64,Commercial,Online
+897,2023-12-05,Western Cape,Petrol,2805.0,1.61,Retail,In-Person
+898,2023-11-07,Eastern Cape,Diesel,687.53,1.25,Retail,Online
+899,2023-07-30,KwaZulu-Natal,Kerosene,3723.46,1.24,Retail,In-Person
+900,2023-03-27,Western Cape,Diesel,820.66,1.21,Retail,Online
+901,2023-07-13,Eastern Cape,Petrol,4804.26,1.64,Retail,Online
+902,2023-04-14,Eastern Cape,Petrol,2089.63,1.38,Retail,Online
+903,2023-09-01,Gauteng,Kerosene,2073.66,1.66,Retail,Online
+904,2023-09-04,KwaZulu-Natal,Kerosene,3476.17,1.31,Retail,In-Person
+905,2023-09-25,Eastern Cape,Diesel,1283.49,1.26,Retail,In-Person
+906,2023-04-28,Eastern Cape,Diesel,3471.36,1.66,Commercial,Online
+907,2023-08-06,KwaZulu-Natal,Diesel,1692.71,1.21,Commercial,Online
+908,2023-02-12,Western Cape,Kerosene,869.77,1.78,Commercial,In-Person
+909,2023-04-07,Gauteng,Kerosene,1829.5,1.66,Retail,Online
+910,2023-09-24,Gauteng,Diesel,3310.99,1.43,Retail,In-Person
+911,2023-07-29,Western Cape,Petrol,1425.59,1.27,Retail,In-Person
+912,2023-11-30,Western Cape,Diesel,3267.56,1.66,Commercial,In-Person
+913,2023-11-10,Western Cape,Kerosene,3397.57,1.52,Commercial,Online
+914,2023-07-31,Eastern Cape,Petrol,688.78,1.78,Commercial,In-Person
+915,2023-05-10,Western Cape,Kerosene,4094.21,1.38,Commercial,In-Person
+916,2023-03-12,Gauteng,Kerosene,4909.87,1.56,Retail,In-Person
+917,2023-12-25,KwaZulu-Natal,Petrol,3120.9,1.65,Retail,In-Person
+918,2023-06-23,Gauteng,Petrol,4152.96,1.59,Commercial,Online
+919,2023-02-16,KwaZulu-Natal,Diesel,1076.43,1.4,Commercial,Online
+920,2023-02-02,Western Cape,Petrol,4676.38,1.33,Commercial,Online
+921,2023-11-08,Gauteng,Kerosene,2174.75,1.46,Commercial,In-Person
+922,2023-11-11,Western Cape,Kerosene,2477.32,1.57,Retail,Online
+923,2023-11-24,Eastern Cape,Diesel,4743.84,1.34,Retail,Online
+924,2023-12-03,Western Cape,Petrol,1046.76,1.32,Retail,Online
+925,2023-11-11,KwaZulu-Natal,Kerosene,4491.16,1.59,Retail,In-Person
+926,2023-05-03,Gauteng,Petrol,1786.58,1.69,Retail,In-Person
+927,2023-07-24,Western Cape,Kerosene,4376.16,1.71,Commercial,In-Person
+928,2023-10-28,KwaZulu-Natal,Kerosene,4635.17,1.35,Retail,Online
+929,2023-02-16,Western Cape,Kerosene,3897.69,1.48,Commercial,In-Person
+930,2023-05-22,KwaZulu-Natal,Kerosene,4288.99,1.64,Retail,In-Person
+931,2023-07-26,Gauteng,Diesel,3994.01,1.59,Retail,In-Person
+932,2023-09-17,Gauteng,Kerosene,1298.43,1.53,Retail,In-Person
+933,2023-06-24,Gauteng,Kerosene,4931.01,1.76,Commercial,In-Person
+934,2023-12-22,Eastern Cape,Diesel,694.28,1.3,Commercial,Online
+935,2023-06-23,Eastern Cape,Kerosene,1092.78,1.64,Commercial,Online
+936,2023-09-04,Gauteng,Diesel,4180.03,1.33,Retail,In-Person
+937,2023-11-21,KwaZulu-Natal,Kerosene,2776.34,1.7,Retail,In-Person
+938,2023-07-31,Western Cape,Kerosene,3797.61,1.53,Retail,In-Person
+939,2023-05-08,Western Cape,Petrol,3156.56,1.51,Commercial,In-Person
+940,2023-02-08,KwaZulu-Natal,Diesel,1838.97,1.54,Commercial,In-Person
+941,2023-04-22,Western Cape,Petrol,3599.98,1.72,Retail,In-Person
+942,2023-04-13,KwaZulu-Natal,Kerosene,3363.31,1.66,Retail,In-Person
+943,2023-04-16,KwaZulu-Natal,Petrol,1220.32,1.48,Retail,In-Person
+944,2023-03-21,Gauteng,Petrol,541.99,1.35,Retail,In-Person
+945,2023-11-11,Gauteng,Kerosene,3769.08,1.8,Retail,In-Person
+946,2023-07-10,Western Cape,Diesel,946.3,1.44,Commercial,In-Person
+947,2023-04-04,Western Cape,Diesel,4100.32,1.32,Retail,Online
+948,2023-01-28,Eastern Cape,Diesel,2997.88,1.64,Retail,In-Person
+949,2023-07-21,KwaZulu-Natal,Diesel,3271.93,1.31,Retail,In-Person
+950,2023-06-11,Gauteng,Petrol,2099.23,1.67,Retail,In-Person
+951,2023-10-25,Gauteng,Diesel,2994.02,1.2,Commercial,In-Person
+952,2023-04-06,Western Cape,Petrol,3924.46,1.22,Commercial,In-Person
+953,2023-11-10,Western Cape,Diesel,3855.8,1.32,Retail,In-Person
+954,2023-08-06,KwaZulu-Natal,Diesel,4811.33,1.42,Commercial,In-Person
+955,2023-07-25,Western Cape,Diesel,1971.19,1.29,Retail,Online
+956,2023-10-22,KwaZulu-Natal,Petrol,1875.22,1.73,Commercial,Online
+957,2023-10-12,Eastern Cape,Diesel,4983.5,1.42,Retail,Online
+958,2023-03-18,Eastern Cape,Petrol,2518.75,1.63,Retail,In-Person
+959,2023-09-13,KwaZulu-Natal,Kerosene,4487.88,1.56,Commercial,In-Person
+960,2023-06-03,Western Cape,Kerosene,2261.87,1.45,Retail,In-Person
+961,2023-02-20,KwaZulu-Natal,Petrol,3630.28,1.2,Retail,In-Person
+962,2023-09-01,Gauteng,Diesel,3288.15,1.41,Commercial,In-Person
+963,2023-07-04,Western Cape,Kerosene,4073.89,1.26,Commercial,In-Person
+964,2023-01-11,Eastern Cape,Petrol,3146.91,1.49,Commercial,Online
+965,2023-10-23,KwaZulu-Natal,Diesel,3390.46,1.24,Commercial,In-Person
+966,2023-12-11,Eastern Cape,Kerosene,3109.93,1.54,Commercial,Online
+967,2023-07-15,Western Cape,Diesel,3022.97,1.56,Retail,Online
+968,2023-11-24,Western Cape,Diesel,3544.11,1.68,Commercial,Online
+969,2023-02-10,KwaZulu-Natal,Diesel,1714.19,1.7,Retail,In-Person
+970,2023-06-12,Western Cape,Kerosene,2742.15,1.25,Commercial,In-Person
+971,2023-05-19,Eastern Cape,Diesel,763.48,1.4,Commercial,In-Person
+972,2023-03-27,KwaZulu-Natal,Petrol,4032.04,1.62,Retail,Online
+973,2023-12-05,Western Cape,Kerosene,4048.77,1.51,Retail,Online
+974,2023-03-27,Eastern Cape,Petrol,2480.9,1.29,Retail,Online
+975,2023-08-31,Gauteng,Petrol,1976.87,1.46,Commercial,Online
+976,2023-02-23,Western Cape,Kerosene,898.7,1.33,Retail,Online
+977,2023-12-02,Eastern Cape,Diesel,3192.01,1.64,Retail,Online
+978,2023-05-26,Eastern Cape,Kerosene,4992.56,1.76,Retail,Online
+979,2023-09-27,KwaZulu-Natal,Petrol,3391.54,1.45,Retail,In-Person
+980,2023-06-16,Eastern Cape,Diesel,3362.8,1.67,Commercial,In-Person
+981,2023-03-11,KwaZulu-Natal,Kerosene,1032.51,1.45,Commercial,In-Person
+982,2023-09-26,Western Cape,Diesel,4279.11,1.43,Commercial,Online
+983,2023-02-15,Eastern Cape,Diesel,3073.43,1.55,Commercial,In-Person
+984,2023-05-14,KwaZulu-Natal,Diesel,1330.14,1.42,Retail,Online
+985,2023-09-25,KwaZulu-Natal,Diesel,2005.3,1.22,Commercial,In-Person
+986,2023-10-01,Gauteng,Kerosene,608.86,1.7,Commercial,In-Person
+987,2023-06-03,Gauteng,Diesel,1728.82,1.51,Commercial,Online
+988,2023-01-04,Western Cape,Petrol,1844.27,1.76,Commercial,In-Person
+989,2023-07-22,KwaZulu-Natal,Petrol,1666.84,1.46,Commercial,In-Person
+990,2023-04-23,Western Cape,Petrol,4427.29,1.71,Commercial,Online
+991,2023-09-22,Western Cape,Diesel,1337.46,1.68,Commercial,In-Person
+992,2023-04-07,Gauteng,Petrol,2561.84,1.49,Retail,In-Person
+993,2023-02-26,Eastern Cape,Kerosene,1100.66,1.25,Commercial,In-Person
+994,2023-12-25,Eastern Cape,Petrol,3775.73,1.5,Commercial,Online
+995,2023-03-19,Gauteng,Kerosene,2465.83,1.64,Retail,Online
+996,2023-02-22,Western Cape,Diesel,3944.81,1.3,Retail,In-Person
+997,2023-01-05,KwaZulu-Natal,Petrol,3246.01,1.28,Retail,Online
+998,2023-09-10,KwaZulu-Natal,Diesel,3881.19,1.59,Commercial,In-Person
+999,2023-09-13,Western Cape,Diesel,4804.77,1.24,Retail,In-Person
+1000,2023-02-11,KwaZulu-Natal,Petrol,756.75,1.37,Commercial,In-Person
